@@ -1,0 +1,1 @@
+v5: 1D fixed path with gap jitter, 2D hex disk, 3D cubic ball with draggable rotation. Auto: coherent two-level statevector N<=12; classical Gibbs otherwise. Explicit quantum mode unavailable above 12. Fixed origin: clamp or conditional per-time quantum probability. Not PRX waveform reproduction. See model dialog. ARC backend unchanged from v4.
