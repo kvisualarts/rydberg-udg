@@ -1,0 +1,1 @@
+v5.1: All three panels use modeless windows. Heatmap docks beside the main graph by default; click Float or drag the title bar to undock. Drag title bars, resize bottom-right, use arrow keys on focused title bar. Reset windows restores layout only. Existing physical/quantum/Gibbs models and ARC service unchanged. v5 notes supersede v4 physics limitations in README.txt.
